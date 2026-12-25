@@ -1,8 +1,13 @@
 ### Hello there, I'm Sylvester Henrique
 
-- 👨‍💻 I'm a Full Stack Engineer with a strong focus on backend development.
-- 🤝 I constantly do `code reviews`, giving feedback based on my own experience and `best practices` adopted by the industry.
-- 💻 When developing solutions I give right attention to crucial aspects as `scalability`, `observability`, `resilience`, `security` and Software Engineer concepts and principles, such as: `SOLID`, `Design Patterns`, `Low Coupling` and `High Cohesion`.
+- 👨‍💻 I'm a **Full Stack Software Engineer** with a strong focus on backend development.
+- 🚀 I develop **scalable, observable, resilient, secure, and maintainable software solutions**.
+- 🏗️ I have experience with **Software Architecture, Distributed Systems, Microservices, Domain-Driven Design (DDD), and Event-Driven Architecture**.
+- 🧩 I apply software engineering principles and best practices, including **SOLID, Design Patterns, Clean Code, Low Coupling, and High Cohesion**.
+- ☁️ I have experience with **Cloud Computing, Containerization, and CI/CD**.
+- 🧪 I value **Automated Testing and Software Quality**, building testable solutions and ensuring confidence in software changes.
+- 🤖 I incorporate **AI-assisted development** into my engineering workflows through MCP servers, multi-agent collaboration, and integrations with tools such as GitHub Copilot and Linear, enabling context-aware development, workflow automation, and coordinated execution of complex engineering tasks.
+- 🤝 I actively engage in **Code Reviews, Technical Discussions, Architectural Decisions, and Knowledge Sharing**, providing constructive feedback and promoting engineering best practices.
 
 <br>
 
